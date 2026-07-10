@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Pytest
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Experiment outputs
+experiments/
+
+# TensorBoard
+runs/
+tensorboard/
+
+# Trained models
+*.zip
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db

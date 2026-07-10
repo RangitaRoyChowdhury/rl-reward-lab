@@ -1,0 +1,11 @@
+env_name: LunarLander-v3
+seed: 0
+
+algorithm: PPO
+total_timesteps: 300_000
+
+n_eval_episodes: 20
+eval_seed: 100
+deterministic_eval: true
+
+experiments_dir: experiments
