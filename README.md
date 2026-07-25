@@ -1,5 +1,5 @@
 # RL Reward Engineering Lab
-
+[![CI](https://github.com/RangitaRoyChowdhury/rl-reward-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/RangitaRoyChowdhury/rl-reward-lab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red)
 ![Stable--Baselines3](https://img.shields.io/badge/Stable--Baselines3-PPO-orange)
