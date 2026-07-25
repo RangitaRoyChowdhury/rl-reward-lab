@@ -1,16 +1,15 @@
 from __future__ import annotations
-from rl_reward_lab.seeding import set_global_seed
 
 import argparse
 
 from stable_baselines3 import PPO
 from stable_baselines3.common.env_util import make_vec_env
+from stable_baselines3.common.vec_env import VecEnv
 
 from rl_reward_lab.config import ExperimentConfig, load_config
 from rl_reward_lab.rewards import make_reward_wrapper
+from rl_reward_lab.seeding import set_global_seed
 
-
-from stable_baselines3.common.vec_env import VecEnv
 
 def build_env(config: ExperimentConfig) -> VecEnv:
     """

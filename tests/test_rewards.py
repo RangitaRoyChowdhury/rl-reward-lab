@@ -6,7 +6,7 @@ import gymnasium as gym
 import numpy as np
 import pytest
 
-from rl_reward_lab.rewards import (
+from rl_reward_lab.rewards import (  # noqa: F401
     ANGULAR_VELOCITY,
     FIRE_MAIN,
     LEG_LEFT,
@@ -254,7 +254,7 @@ def test_safety_reward_integrates_with_real_environment() -> None:
         "safety",
     )
 
-    observation, _ = env.reset(seed=0)
+    _observation, _ = env.reset(seed=0)
 
     _, reward, _, _, info = env.step(
     env.action_space.sample()

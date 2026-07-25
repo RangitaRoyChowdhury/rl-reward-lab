@@ -31,7 +31,7 @@ class AnomalousEpisode:
 
 
 def find_anomalous_episodes(
-    result: "EvaluationResult",
+    result: EvaluationResult,
     z_threshold: float = 1.5,
 ) -> list[AnomalousEpisode]:
     """
