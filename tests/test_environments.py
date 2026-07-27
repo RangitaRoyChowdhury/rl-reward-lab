@@ -8,7 +8,7 @@ ENV_NAME = "LunarLander-v3"
 
 
 @pytest.fixture
-def env() -> gym.Env: # type: ignore
+def env() -> gym.Env:  # type: ignore
     """Create and tear down a fresh environment instance per test."""
     environment = gym.make(ENV_NAME)
     yield environment

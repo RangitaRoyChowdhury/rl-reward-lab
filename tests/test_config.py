@@ -116,10 +116,7 @@ def test_model_path_property(
 
     config = load_config(config_files)
 
-    assert (
-        config.model_path
-        == Path("experiments") / "safety_run" / "model.zip"
-    )
+    assert config.model_path == Path("experiments") / "safety_run" / "model.zip"
 
 
 def test_invalid_reward_version_raises_error(

@@ -256,9 +256,7 @@ def test_safety_reward_integrates_with_real_environment() -> None:
 
     _observation, _ = env.reset(seed=0)
 
-    _, reward, _, _, info = env.step(
-    env.action_space.sample()
-    )
+    _, reward, _, _, info = env.step(env.action_space.sample())
 
     env.close()
 

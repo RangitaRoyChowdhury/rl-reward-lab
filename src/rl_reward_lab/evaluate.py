@@ -84,10 +84,7 @@ def evaluate(
 
         episode_rewards.append(total_reward)
 
-        print(
-            f"Episode {episode + 1:>2}/{config.n_eval_episodes} "
-            f"| Reward: {total_reward:8.2f}"
-        )
+        print(f"Episode {episode + 1:>2}/{config.n_eval_episodes} | Reward: {total_reward:8.2f}")
 
     env.close()
 
@@ -96,9 +93,7 @@ def evaluate(
 
 def parse_args() -> argparse.Namespace:
     """Parse command-line arguments."""
-    parser = argparse.ArgumentParser(
-        description="Evaluate a trained PPO agent."
-    )
+    parser = argparse.ArgumentParser(description="Evaluate a trained PPO agent.")
 
     parser.add_argument(
         "--config",

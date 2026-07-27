@@ -107,11 +107,7 @@ class SafetyReward(BaseRewardWrapper):
 
         penalty = self.SPIN_PENALTY * abs(observation[ANGULAR_VELOCITY])
 
-        landed = (
-            terminated
-            and bool(observation[LEG_LEFT])
-            and bool(observation[LEG_RIGHT])
-        )
+        landed = terminated and bool(observation[LEG_LEFT]) and bool(observation[LEG_RIGHT])
 
         if landed:
             landing_speed = np.hypot(
@@ -161,10 +157,7 @@ class HumanPreferenceReward(BaseRewardWrapper):
         info: dict[str, Any],
     ) -> float:
 
-        switched = (
-            self._previous_action is not None
-            and action != self._previous_action
-        )
+        switched = self._previous_action is not None and action != self._previous_action
 
         penalty = self.SWITCH_PENALTY if switched else 0.0
 

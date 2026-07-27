@@ -35,7 +35,7 @@ def train(config: ExperimentConfig) -> None:
     config.run_dir.mkdir(parents=True, exist_ok=True)
 
     env = build_env(config)
-    
+
     if config.algorithm.lower() != "ppo":
         raise ValueError(f"Unsupported algorithm: {config.algorithm}")
 
@@ -45,16 +45,16 @@ def train(config: ExperimentConfig) -> None:
         seed=config.seed,
         verbose=1,
         tensorboard_log="experiments/tensorboard",
-        )
-    
+    )
+
     from rl_reward_lab.callbacks import build_callbacks
-    
+
     model.learn(
         total_timesteps=config.total_timesteps,
         progress_bar=True,
         tb_log_name=config.experiment_name,
         callback=build_callbacks(config),
-        )
+    )
 
     model.save(config.model_path)
 
@@ -72,9 +72,7 @@ def parse_args() -> argparse.Namespace:
     """
     Parse command-line arguments.
     """
-    parser = argparse.ArgumentParser(
-        description="Train a PPO agent using reward engineering."
-    )
+    parser = argparse.ArgumentParser(description="Train a PPO agent using reward engineering.")
 
     parser.add_argument(
         "--config",

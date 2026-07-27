@@ -80,9 +80,7 @@ def summarize(anomalies: list[AnomalousEpisode]) -> str:
     if not anomalies:
         return "No anomalous episodes detected."
 
-    lines = [
-        f"{len(anomalies)} anomalous episode(s) detected:"
-    ]
+    lines = [f"{len(anomalies)} anomalous episode(s) detected:"]
 
     lines.extend(
         f"  Episode {episode.episode_index:2d} | "

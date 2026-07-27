@@ -114,15 +114,10 @@ def _validate_config(config: dict[str, Any], source: Path) -> None:
 
     if missing_fields:
         missing = ", ".join(sorted(missing_fields))
-        raise ValueError(
-            f"{source.name} is missing required field(s): {missing}"
-        )
+        raise ValueError(f"{source.name} is missing required field(s): {missing}")
 
     reward_version = config["reward_version"]
 
     if reward_version not in VALID_REWARD_VERSIONS:
         valid = ", ".join(sorted(VALID_REWARD_VERSIONS))
-        raise ValueError(
-            f"Invalid reward_version '{reward_version}'. "
-            f"Expected one of: {valid}"
-        )
+        raise ValueError(f"Invalid reward_version '{reward_version}'. Expected one of: {valid}")
